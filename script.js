@@ -1,5 +1,4 @@
-const API = "https://your-app.onrender.com/messages";
-
+const API = "https://message-app-3-krzl.onrender.com/messages";
 async function sendMessage() {
   const msg = document.getElementById("msg").value;
 
